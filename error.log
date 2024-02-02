@@ -1,0 +1,362 @@
+2023-11-06 14:09:37,970 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "E:/WORK/¿ªÎï¹¤Òµ/server.py", line 60, in detect_main
+NameError: name 'response' is not defined
+2023-11-06 14:09:37,979 - werkzeug - INFO - 192.168.10.194 - - [06/Nov/2023 14:09:37] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-06 14:15:39,669 - werkzeug - INFO - 167.248.133.122 - - [06/Nov/2023 14:15:39] "[32mGET / HTTP/1.1[0m" 302 -
+2023-11-06 14:15:40,121 - werkzeug - INFO - 167.248.133.122 - - [06/Nov/2023 14:15:40] "[32mGET / HTTP/1.1[0m" 302 -
+2023-11-06 14:15:40,606 - werkzeug - ERROR - 167.248.133.122 - - [06/Nov/2023 14:15:40] code 505, message Invalid HTTP version (2.0)
+2023-11-06 14:15:40,606 - werkzeug - INFO - 167.248.133.122 - - [06/Nov/2023 14:15:40] "[35m[1mPRI * HTTP/2.0[0m" HTTPStatus.HTTP_VERSION_NOT_SUPPORTED -
+2023-11-06 14:15:41,061 - server - ERROR - Exception on /detect [GET]
+Traceback (most recent call last):
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "E:/WORK/¿ªÎï¹¤Òµ/server.py", line 63, in detect_main
+    return response
+NameError: name 'response' is not defined
+2023-11-06 14:15:41,063 - werkzeug - INFO - 167.248.133.122 - - [06/Nov/2023 14:15:41] "[35m[1mGET /detect HTTP/1.1[0m" 500 -
+2023-11-06 14:15:41,519 - werkzeug - ERROR - 167.248.133.122 - - [06/Nov/2023 14:15:41] code 505, message Invalid HTTP version (2.0)
+2023-11-06 14:15:41,519 - werkzeug - INFO - 167.248.133.122 - - [06/Nov/2023 14:15:41] "[35m[1mPRI * HTTP/2.0[0m" HTTPStatus.HTTP_VERSION_NOT_SUPPORTED -
+2023-11-16 15:23:06,065 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 15:23:06] "[33mPOST /detect_main HTTP/1.1[0m" 404 -
+2023-11-16 15:23:08,058 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 15:23:08] "[33mPOST /detect_main HTTP/1.1[0m" 404 -
+2023-11-16 15:23:35,909 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 15:23:35] "[33mPOST /detect_main/ HTTP/1.1[0m" 404 -
+2023-11-16 15:24:03,104 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "E:/WORK/¿ªÎï¹¤Òµ/server.py", line 64, in detect_main
+    if_detect = request.json["state"]
+TypeError: string indices must be integers
+2023-11-16 15:24:03,106 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 15:24:03] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-16 15:24:43,919 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 15:24:43] "[33mPOST /detect/ HTTP/1.1[0m" 404 -
+2023-11-16 15:24:44,940 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 15:24:44] "[33mPOST /detect/ HTTP/1.1[0m" 404 -
+2023-11-16 15:24:45,084 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 15:24:45] "[33mPOST /detect/ HTTP/1.1[0m" 404 -
+2023-11-16 15:24:45,227 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 15:24:45] "[33mPOST /detect/ HTTP/1.1[0m" 404 -
+2023-11-16 15:25:50,595 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "E:/WORK/¿ªÎï¹¤Òµ/server.py", line 65, in detect_main
+    if_detect = request.json["state"]
+TypeError: string indices must be integers
+2023-11-16 15:25:50,987 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 15:25:50] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-16 16:14:27,644 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "E:/WORK/¿ªÎï¹¤Òµ/server.py", line 69, in detect_main
+    result = my_yolo.start_detect(img)
+  File "E:\WORK\¿ªÎï¹¤Òµ\yolov5data\new_yolo_detect.py", line 148, in start_detect
+    detection_error["missing"].append(pointLoca)
+KeyError: 'missing'
+2023-11-16 16:14:27,646 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 16:14:27] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-16 16:14:55,185 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "E:/WORK/¿ªÎï¹¤Òµ/server.py", line 69, in detect_main
+    result = my_yolo.start_detect(img)
+  File "E:\WORK\¿ªÎï¹¤Òµ\yolov5data\new_yolo_detect.py", line 148, in start_detect
+    detection_error["missing"].append(pointLoca)
+KeyError: 'missing'
+2023-11-16 16:14:55,186 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 16:14:55] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-16 16:16:10,827 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\ProgramData\Anaconda3\envs\TJZ\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "E:/WORK/¿ªÎï¹¤Òµ/server.py", line 69, in detect_main
+    result = my_yolo.start_detect(img)
+  File "E:\WORK\¿ªÎï¹¤Òµ\yolov5data\new_yolo_detect.py", line 148, in start_detect
+    detection_error["missing"].append(pointLoca)
+KeyError: 'missing'
+2023-11-16 16:16:13,453 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 16:16:13] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-16 16:24:03,395 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 16:24:03] "POST /detect HTTP/1.1" 200 -
+2023-11-16 16:39:22,682 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 16:39:22] "POST /detect HTTP/1.1" 200 -
+2023-11-16 16:53:45,696 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 16:53:45] "POST /detect HTTP/1.1" 200 -
+2023-11-16 16:54:19,120 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 16:54:19] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:33:57,374 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:33:57] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:34:09,487 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:34:09] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:37:52,929 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:37:52] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:39:01,210 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:39:01] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:39:27,168 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:39:27] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:39:37,518 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:39:37] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:39:43,653 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:39:43] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:39:45,297 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:39:45] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:41:10,129 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:41:10] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:41:14,313 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:41:14] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:42:21,889 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:42:21] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:43:57,721 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:43:57] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:44:00,045 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:44:00] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:44:05,033 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:44:05] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:44:07,284 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:44:07] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:44:08,682 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:44:08] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:56:03,223 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:56:03] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:56:34,588 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:56:34] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:56:38,171 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:56:38] "POST /detect HTTP/1.1" 200 -
+2023-11-16 17:56:40,043 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 17:56:40] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:35:35,193 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:35:35] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:36:40,205 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:36:40] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:36:41,617 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:36:41] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:36:42,711 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:36:42] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:36:44,572 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:36:44] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:36:45,786 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:36:45] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:36:47,219 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:36:47] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:36:50,763 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:36:50] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:36:52,251 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:36:52] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:37:12,589 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:37:12] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:37:27,999 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:37:27] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:38:27,450 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:38:27] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:39:40,281 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:39:40] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:40:04,708 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:40:04] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:41:25,055 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:41:25] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:43:14,872 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:43:14] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:53:37,873 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:53:37] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:53:42,738 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:53:42] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:58:00,597 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:58:00] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:58:01,933 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:58:01] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:58:02,941 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:58:02] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:58:04,903 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:58:04] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:58:07,196 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:58:07] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:58:08,847 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:58:08] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:58:34,362 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:58:34] "POST /detect HTTP/1.1" 200 -
+2023-11-16 18:59:41,166 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 18:59:41] "POST /detect HTTP/1.1" 200 -
+2023-11-16 19:01:49,609 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 19:01:49] "POST /detect HTTP/1.1" 200 -
+2023-11-16 19:02:01,476 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 19:02:01] "POST /detect HTTP/1.1" 200 -
+2023-11-16 19:41:31,476 - werkzeug - INFO - 192.168.10.194 - - [16/Nov/2023 19:41:31] "POST /detect HTTP/1.1" 200 -
+2023-11-16 22:49:52,152 - werkzeug - INFO - 167.94.138.124 - - [16/Nov/2023 22:49:52] "[32mGET / HTTP/1.1[0m" 302 -
+2023-11-16 22:49:55,654 - werkzeug - INFO - 167.94.138.124 - - [16/Nov/2023 22:49:55] "[32mGET / HTTP/1.1[0m" 302 -
+2023-11-16 22:49:56,118 - werkzeug - ERROR - 167.94.138.124 - - [16/Nov/2023 22:49:56] code 505, message Invalid HTTP version (2.0)
+2023-11-16 22:49:56,118 - werkzeug - INFO - 167.94.138.124 - - [16/Nov/2023 22:49:56] "[35m[1mPRI * HTTP/2.0[0m" HTTPStatus.HTTP_VERSION_NOT_SUPPORTED -
+2023-11-16 22:49:59,590 - werkzeug - INFO - 167.94.138.124 - - [16/Nov/2023 22:49:59] "[31m[1mGET /detect HTTP/1.1[0m" 400 -
+2023-11-16 22:50:00,037 - werkzeug - ERROR - 167.94.138.124 - - [16/Nov/2023 22:50:00] code 505, message Invalid HTTP version (2.0)
+2023-11-16 22:50:00,037 - werkzeug - INFO - 167.94.138.124 - - [16/Nov/2023 22:50:00] "[35m[1mPRI * HTTP/2.0[0m" HTTPStatus.HTTP_VERSION_NOT_SUPPORTED -
+2023-11-17 09:18:35,381 - werkzeug - INFO - 192.168.10.194 - - [17/Nov/2023 09:18:35] "POST /detect HTTP/1.1" 200 -
+2023-11-17 10:21:03,148 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:21:03] "POST /detect HTTP/1.1" 200 -
+2023-11-17 10:21:07,110 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:21:07] "POST /detect HTTP/1.1" 200 -
+2023-11-17 10:33:22,893 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "D:/Detect/¿ªÎï¹¤Òµ/server.py", line 70, in detect_main
+    result, detect_img = my_yolo.start_detect(img)
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\new_yolo_detect.py", line 159, in start_detect
+    annotator.box_label(xyxy, label, color=colors(c, True))
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\utils\plots.py", line 97, in box_label
+    w, h = self.font.getsize(label)  # text width, height
+AttributeError: 'FreeTypeFont' object has no attribute 'getsize'
+2023-11-17 10:33:22,902 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:33:22] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-17 10:33:36,036 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "D:/Detect/¿ªÎï¹¤Òµ/server.py", line 70, in detect_main
+    result, detect_img = my_yolo.start_detect(img)
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\new_yolo_detect.py", line 159, in start_detect
+    annotator.box_label(xyxy, label, color=colors(c, True))
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\utils\plots.py", line 97, in box_label
+    w, h = self.font.getsize(label)  # text width, height
+AttributeError: 'FreeTypeFont' object has no attribute 'getsize'
+2023-11-17 10:33:36,036 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:33:36] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-17 10:34:02,353 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "D:/Detect/¿ªÎï¹¤Òµ/server.py", line 70, in detect_main
+    result, detect_img = my_yolo.start_detect(img)
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\new_yolo_detect.py", line 159, in start_detect
+    annotator.box_label(xyxy, label, color=colors(c, True))
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\utils\plots.py", line 97, in box_label
+    w, h = self.font.getsize(label)  # text width, height
+AttributeError: 'FreeTypeFont' object has no attribute 'getsize'
+2023-11-17 10:34:02,354 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:34:02] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-17 10:34:29,839 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "D:/Detect/¿ªÎï¹¤Òµ/server.py", line 70, in detect_main
+    result, detect_img = my_yolo.start_detect(img)
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\new_yolo_detect.py", line 159, in start_detect
+    annotator.box_label(xyxy, label, color=colors(c, True))
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\utils\plots.py", line 97, in box_label
+    w, h = self.font.getsize(label)  # text width, height
+AttributeError: 'FreeTypeFont' object has no attribute 'getsize'
+2023-11-17 10:34:29,840 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:34:29] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-17 10:34:59,514 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "D:/Detect/¿ªÎï¹¤Òµ/server.py", line 70, in detect_main
+    result, detect_img = my_yolo.start_detect(img)
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\new_yolo_detect.py", line 159, in start_detect
+    annotator.box_label(xyxy, label, color=colors(c, True))
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\utils\plots.py", line 97, in box_label
+    w, h = self.font.getsize(label)  # text width, height
+AttributeError: 'FreeTypeFont' object has no attribute 'getsize'
+2023-11-17 10:35:01,333 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:35:01] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-17 10:35:52,454 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "D:/Detect/¿ªÎï¹¤Òµ/server.py", line 70, in detect_main
+    result, detect_img = my_yolo.start_detect(img)
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\new_yolo_detect.py", line 159, in start_detect
+    annotator.box_label(xyxy, label, color=colors(c, True))
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\utils\plots.py", line 97, in box_label
+    w, h = self.font.getsize(label)  # text width, height
+AttributeError: 'FreeTypeFont' object has no attribute 'getsize'
+2023-11-17 10:35:52,783 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:35:52] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-17 10:37:01,027 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "D:/Detect/¿ªÎï¹¤Òµ/server.py", line 70, in detect_main
+    result, detect_img = my_yolo.start_detect(img)
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\new_yolo_detect.py", line 159, in start_detect
+    annotator.box_label(xyxy, label, color=colors(c, True))
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\utils\plots.py", line 97, in box_label
+    w, h = self.font.getsize(label)  # text width, height
+AttributeError: 'FreeTypeFont' object has no attribute 'getsize'
+2023-11-17 10:37:01,432 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:37:01] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-17 10:43:14,132 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:43:14] "POST /detect HTTP/1.1" 200 -
+2023-11-17 10:46:41,161 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:46:41] "POST /detect HTTP/1.1" 200 -
+2023-11-17 10:46:47,907 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:46:47] "POST /detect HTTP/1.1" 200 -
+2023-11-17 10:46:50,965 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 10:46:50] "POST /detect HTTP/1.1" 200 -
+2023-11-17 15:30:46,590 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "D:/Detect/¿ªÎï¹¤Òµ/server.py", line 70, in detect_main
+    result, detect_img = my_yolo.start_detect(img)
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\new_yolo_detect.py", line 90, in start_detect
+    detect_img = image.copy()
+AttributeError: 'NoneType' object has no attribute 'copy'
+2023-11-17 15:30:46,601 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 15:30:46] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-17 15:31:02,127 - server - ERROR - Exception on /detect [POST]
+Traceback (most recent call last):
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 2525, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1822, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1820, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\anconda\envs\cuda116_p3.8\lib\site-packages\flask\app.py", line 1796, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "D:/Detect/¿ªÎï¹¤Òµ/server.py", line 70, in detect_main
+    result, detect_img = my_yolo.start_detect(img)
+  File "D:\Detect\¿ªÎï¹¤Òµ\yolov5data\new_yolo_detect.py", line 90, in start_detect
+    detect_img = image.copy()
+AttributeError: 'NoneType' object has no attribute 'copy'
+2023-11-17 15:31:02,127 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 15:31:02] "[35m[1mPOST /detect HTTP/1.1[0m" 500 -
+2023-11-17 15:45:12,996 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 15:45:12] "POST /detect HTTP/1.1" 200 -
+2023-11-17 15:45:27,971 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 15:45:27] "POST /detect HTTP/1.1" 200 -
+2023-11-17 15:45:31,769 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 15:45:31] "POST /detect HTTP/1.1" 200 -
+2023-11-17 15:45:39,946 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 15:45:39] "POST /detect HTTP/1.1" 200 -
+2023-11-17 15:50:49,346 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 15:50:49] "POST /detect HTTP/1.1" 200 -
+2023-11-17 15:52:31,014 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 15:52:31] "POST /detect HTTP/1.1" 200 -
+2023-11-17 15:53:29,910 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 15:53:29] "POST /detect HTTP/1.1" 200 -
+2023-11-17 15:53:48,618 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 15:53:48] "POST /detect HTTP/1.1" 200 -
+2023-11-17 15:54:18,596 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 15:54:18] "POST /detect HTTP/1.1" 200 -
+2023-11-17 15:55:16,069 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 15:55:16] "POST /detect HTTP/1.1" 200 -
+2023-11-17 16:01:32,012 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 16:01:32] "POST /detect HTTP/1.1" 200 -
+2023-11-17 16:02:02,210 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 16:02:02] "POST /detect HTTP/1.1" 200 -
+2023-11-17 16:04:36,547 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 16:04:36] "POST /detect HTTP/1.1" 200 -
+2023-11-17 16:07:27,093 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 16:07:27] "POST /detect HTTP/1.1" 200 -
+2023-11-17 16:07:33,093 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 16:07:33] "POST /detect HTTP/1.1" 200 -
+2023-11-17 16:08:09,347 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 16:08:09] "POST /detect HTTP/1.1" 200 -
+2023-11-17 16:08:27,111 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 16:08:27] "POST /detect HTTP/1.1" 200 -
+2023-11-17 16:09:06,031 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 16:09:06] "POST /detect HTTP/1.1" 200 -
+2023-11-17 16:09:34,120 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 16:09:34] "POST /detect HTTP/1.1" 200 -
+2023-11-17 16:10:52,972 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 16:10:52] "POST /detect HTTP/1.1" 200 -
+2023-11-17 16:18:00,644 - werkzeug - INFO - 192.168.10.40 - - [17/Nov/2023 16:18:00] "POST /detect HTTP/1.1" 200 -
